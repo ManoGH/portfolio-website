@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal software engineering and AI developer portfolio showcasing full-stack projects, skills, and contact details." />
+  <title>Alex Rivera | Software & AI Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link for Keyboard & Screen Reader Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="Alex Rivera Home">Alex<span>.dev</span></a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm Alex Rivera</p>
+          <h1>Building Intelligent Systems & Scalable Web Applications</h1>
+          <p class="lead">
+            Full-stack software developer specializing in AI integration, cloud-native Java/Python backends, and accessible web interfaces.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80"
+            alt="Developer workspace featuring a laptop displaying clean source code on a minimalist desk"
+            width="600"
+            height="450"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>
+            I am a software engineer focused on bridging applied artificial intelligence with practical, user-friendly applications. My background spans backend API development, data science pipelines, and responsive front-end engineering.
+          </p>
+          <p>
+            Whether architecting containerized Spring Boot services or building interactive dashboards in Python and React, I prioritize clean code, accessibility, and measurable performance.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend & Accessibility</h3>
+            <ul>
+              <li>Semantic HTML5 & ARIA</li>
+              <li>Responsive CSS3 (Grid / Flexbox)</li>
+              <li>JavaScript (ES6+) & React</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Backend & Cloud</h3>
+            <ul>
+              <li>Java & Spring Boot</li>
+              <li>Python (Flask & Django)</li>
+              <li>Docker & RESTful APIs</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Data & AI</h3>
+            <ul>
+              <li>Machine Learning Pipelines</li>
+              <li>SQL & Data Visualization</li>
+              <li>LLM Prompt & API Workflows</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section with Interactive Filtering -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <div class="filter-controls" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Full-Stack Web</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI & Data</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+              alt="Dashboard interface showing healthcare appointment scheduling and clinic analytics"
+              width="600"
+              height="360"
+            />
+            <div class="project-body">
+              <span class="tag">Full-Stack Web</span>
+              <h3>Smart Clinic Management System</h3>
+              <p>A containerized healthcare scheduling platform built with Java Spring Boot, JPA, REST APIs, and automated CI/CD workflows.</p>
+              <a href="#" class="project-link" aria-label="View Smart Clinic Management System source code">View Repository &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80"
+              alt="Data visualization charts and rocket launch telemetry graphs on a dark screen"
+              width="600"
+              height="360"
+            />
+            <div class="project-body">
+              <span class="tag">AI & Data</span>
+              <h3>Orbital Launch Success Predictor</h3>
+              <p>End-to-end data science pipeline utilizing REST APIs, SQL exploratory analysis, geospatial mapping, and predictive classification models.</p>
+              <a href="#" class="project-link" aria-label="View Orbital Launch Success Predictor case study">View Case Study &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
+              alt="Interactive analytics dashboard with financial metrics and responsive layout"
+              width="600"
+              height="360"
+            />
+            <div class="project-body">
+              <span class="tag">Full-Stack Web</span>
+              <h3>Interactive Telemetry Dashboard</h3>
+              <p>Responsive web dashboard built with Python Dash and React, delivering real-time filtering and accessible data visualizations.</p>
+              <a href="#" class="project-link" aria-label="View Interactive Telemetry Dashboard live demo">Live Demo &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section with Accessible Validation -->
+    <section id="contact" class="section">
+      <div class="container contact-wrapper">
+        <h2>Get In Touch</h2>
+        <p>Have a project in mind or want to discuss software and AI engineering opportunities? Send a message below.</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error" />
+            <span class="error-msg" id="name-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error" />
+            <span class="error-msg" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+            <span class="error-msg" id="message-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Alex Rivera. Built with semantic HTML, responsive CSS, and vanilla JavaScript.</p>
+      <ul class="social-links">
+        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
